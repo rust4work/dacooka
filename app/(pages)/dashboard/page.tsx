@@ -11,15 +11,15 @@ import Link from "next/link";
 
 export default function Dashboard() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50">
+    <div className="min-h-screen bg-linear-to-br from-blue-50 via-white to-indigo-50">
       <div className="max-w-6xl mx-auto px-6 py-12">
         {/* Header */}
         <nav className="flex items-center justify-between mb-12">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center">
+            <div className="w-10 h-10 bg-linear-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center">
               <ChefHat className="w-6 h-6 text-white" />
             </div>
-            <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
+            <span className="text-2xl font-bold bg-linear-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">
               DaCooka
             </span>
           </div>
@@ -40,7 +40,7 @@ export default function Dashboard() {
           </div>
           <h1 className="text-5xl md:text-6xl font-bold mb-4">
             Choose Your{" "}
-            <span className="bg-gradient-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-blue-500 to-indigo-500 bg-clip-text text-transparent">
               Culinary
             </span>
             <br />
@@ -57,7 +57,7 @@ export default function Dashboard() {
           {/* Random Recipe Card */}
           <Link href="/random">
             <button className="group bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:shadow-blue-200/50 transition-all hover:-translate-y-1 border-2 border-transparent hover:border-blue-200 text-left">
-              <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <div className="w-16 h-16 bg-linear-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Shuffle className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-bold mb-3 text-gray-900">
@@ -78,7 +78,7 @@ export default function Dashboard() {
           <Link href="/pairing">
             {" "}
             <button className="group bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:shadow-indigo-200/50 transition-all hover:-translate-y-1 border-2 border-transparent hover:border-indigo-200 text-left">
-              <div className="w-16 h-16 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <div className="w-16 h-16 bg-linear-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Wine className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-bold mb-3 text-gray-900">
@@ -99,7 +99,7 @@ export default function Dashboard() {
           <Link href="/calorie">
             {" "}
             <button className="group bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:shadow-cyan-200/50 transition-all hover:-translate-y-1 border-2 border-transparent hover:border-cyan-200 text-left">
-              <div className="w-16 h-16 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+              <div className="w-16 h-16 bg-linear-to-br from-cyan-500 to-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Target className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-bold mb-3 text-gray-900">
@@ -121,19 +121,19 @@ export default function Dashboard() {
         <div className="mt-16 bg-white rounded-3xl shadow-lg shadow-gray-200/50 border border-gray-100 p-8 max-w-5xl mx-auto">
           <div className="grid md:grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-4xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-2">
+              <div className="text-4xl font-bold bg-linear-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent mb-2">
                 1000+
               </div>
               <div className="text-gray-600">Recipes Available</div>
             </div>
             <div>
-              <div className="text-4xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">
+              <div className="text-4xl font-bold bg-linear-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent mb-2">
                 500+
               </div>
               <div className="text-gray-600">Drink Pairings</div>
             </div>
             <div>
-              <div className="text-4xl font-bold bg-gradient-to-r from-cyan-600 to-blue-600 bg-clip-text text-transparent mb-2">
+              <div className="text-4xl font-bold bg-linear-to-r from-cyan-600 to-blue-600 bg-clip-text text-transparent mb-2">
                 24/7
               </div>
               <div className="text-gray-600">Always Available</div>

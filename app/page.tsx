@@ -4,16 +4,16 @@ import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-amber-50">
+    <div className="min-h-screen bg-linear-to-br from-blue-50 via-white to-amber-50">
       {/* Hero Section */}
       <div className="max-w-6xl mx-auto px-6 py-20">
         {/* Header */}
         <nav className="flex items-center justify-between mb-20">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center">
+            <div className="w-10 h-10 bg-linear-to-br from-blue-500 to-blue-600 rounded-xl flex items-center justify-center">
               <ChefHat className="w-6 h-6 text-white" />
             </div>
-            <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-600 bg-clip-text text-transparent">
+            <span className="text-2xl font-bold bg-linear-to-r from-blue-600 to-blue-600 bg-clip-text text-transparent">
               DaCooka
             </span>
           </div>
@@ -31,7 +31,7 @@ export default function Home() {
 
           <h1 className="text-6xl md:text-7xl font-bold mb-6 leading-tight">
             Turn Your{" "}
-            <span className="bg-gradient-to-r from-blue-500 to-blue-600 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-blue-500 to-blue-600 bg-clip-text text-transparent">
               Ingredients
             </span>
             <br />
@@ -48,7 +48,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link href="/dashboard">
               {" "}
-              <button className="group px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 text-white rounded-2xl font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-xl hover:shadow-blue-500/40 transition-all hover:-translate-y-0.5 flex items-center gap-2">
+              <button className="group px-8 py-4 bg-linear-to-r from-blue-500 to-blue-600 text-white rounded-2xl font-semibold text-lg shadow-lg shadow-blue-500/30 hover:shadow-xl hover:shadow-blue-500/40 transition-all hover:-translate-y-0.5 flex items-center gap-2">
                 Get Started
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </button>
