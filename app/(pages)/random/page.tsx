@@ -126,9 +126,11 @@ export default function RandomRecipesPage() {
                   </div>
 
                   {/* View Recipe Button */}
-                  <button className="mt-4 w-full py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold hover:bg-blue-100 transition-colors">
-                    View Recipe
-                  </button>
+                  <Link href={recipe.sourceUrl}>
+                    <button className="mt-4 w-full py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold hover:bg-blue-100 transition-colors">
+                      View Recipe
+                    </button>
+                  </Link>
                 </div>
               </div>
             ))}

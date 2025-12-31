@@ -2,7 +2,7 @@ import React from "react";
 import {
   ChefHat,
   Shuffle,
-  Wine,
+  Search,
   Target,
   ArrowLeft,
   Sparkles,
@@ -74,22 +74,22 @@ export default function Dashboard() {
             </button>
           </Link>
 
-          {/* Meal Pairing Card */}
-          <Link href="/pairing">
+          {/* Shopping list Card */}
+          <Link href="/recipes">
             {" "}
             <button className="group bg-white p-8 rounded-3xl shadow-lg shadow-gray-200/50 hover:shadow-xl hover:shadow-indigo-200/50 transition-all hover:-translate-y-1 border-2 border-transparent hover:border-indigo-200 text-left">
               <div className="w-16 h-16 bg-linear-to-br from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                <Wine className="w-8 h-8 text-white" />
+                <Search className="w-8 h-8 text-white" />
               </div>
               <h3 className="text-2xl font-bold mb-3 text-gray-900">
-                Pair Your Meal
+                Look for Recipes
               </h3>
               <p className="text-gray-600 mb-4 leading-relaxed">
-                Find the perfect drink to complement your dish and elevate your
+                Find the perfect recipe to complement your dish and elevate your
                 dining experience.
               </p>
               <div className="flex items-center gap-2 text-indigo-600 font-semibold group-hover:gap-3 transition-all">
-                Find Pairing
+                Look for Recipes
                 <span className="text-xl">→</span>
               </div>
             </button>

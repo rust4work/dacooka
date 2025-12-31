@@ -13,12 +13,18 @@ export const RecipeService = {
     return response.data.recipes;
   },
 
-  // Feature 2: Search by Ingredients
-  searchByIngredients: async (ingredients: string) => {
-    const response = await apiClient.get("/recipes/findByIngredients", {
-      params: { ingredients, number: 5 },
+  // Feature 2: Seatch Recipe
+
+  searchRecipe: async (query: string) => {
+    const { data } = await apiClient.get("/recipes/complexSearch", {
+      params: { query, number: 5 },
     });
-    return response.data;
+    return data; // Spoonacular-style response
+  },
+
+  getRecipeDetails: async (id: number) => {
+    const { data } = await apiClient.get(`/recipes/${id}/information`);
+    return data;
   },
 
   // Feature 3: Get Substitutes (The "Extra" feature)
