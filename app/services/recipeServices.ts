@@ -17,9 +17,21 @@ export const RecipeService = {
 
   searchRecipe: async (query: string) => {
     const { data } = await apiClient.get("/recipes/complexSearch", {
-      params: { query, number: 5 },
+      params: { query, number: 5, addRecipeInformation: true },
     });
     return data; // Spoonacular-style response
+  },
+
+  findByCalories: async (min: number, max: number, number: number = 9) => {
+    const { data } = await apiClient.get("/recipes/complexSearch", {
+      params: {
+        minCalories: min,
+        maxCalories: max,
+        number,
+        addRecipeInformation: true,
+      },
+    });
+    return data;
   },
 
   getRecipeDetails: async (id: number) => {

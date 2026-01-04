@@ -143,9 +143,12 @@ export default function SearchPage() {
                 <h2 className="text-2xl font-bold mb-4 text-gray-900">
                   About This Recipe
                 </h2>
-                <p className="text-gray-600 text-lg leading-relaxed">
-                  {selectedRecipe.summary}
-                </p>
+                <p
+                  className="text-gray-600 text-lg leading-relaxed"
+                  dangerouslySetInnerHTML={{
+                    __html: selectedRecipe.summary,
+                  }}
+                />
               </div>
 
               {/* Nutrition */}

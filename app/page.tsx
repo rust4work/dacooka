@@ -54,7 +54,7 @@ export default function Home() {
               </button>
             </Link>
 
-            <Link href="/search">
+            <Link href="/recipes">
               <button className="px-8 py-4 bg-white text-gray-700 rounded-2xl font-semibold text-lg border-2 border-gray-200 hover:border-blue-300 hover:text-blue-600 transition-all hover:-translate-y-0.5 flex items-center gap-2">
                 <Search className="w-5 h-5" />
                 Search Recipes
