@@ -1,5 +1,7 @@
 // src/types/recipe.ts
 
+import { Key } from "react";
+
 export interface Ingredient {
   id: number;
   name: string;
@@ -44,8 +46,12 @@ export interface RecipeShort {
 }
 
 export interface RecipeDetails extends RecipeShort {
+  sourceUrl: string | undefined;
   summary: string;
-  extendedIngredients: { original: string }[];
+  extendedIngredients: {
+    id: Key | null | undefined;
+    original: string;
+  }[];
   nutrition?: RecipeNutrition;
 }
 
