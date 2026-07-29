@@ -53,5 +53,5 @@ To run this project locally:
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/StartYourDayRight/dacooka.git](https://github.com/StartYourDayRight/dacooka.git)
+   git clone (https://github.com/rust4work/dacooka)
    cd dacooka
